@@ -6,7 +6,7 @@
   <img src="images/logo_0.png" alt="Image-Gen-Server Logo" width="100%">
 </div>
 
-[![smithery badge](https://smithery.ai/badge/@fengin/image-gen-server)](https://smithery.ai/server/@fengin/image-gen-server)
+[![Listed on Skillselion](https://skillselion.com/badge/mcp/tool/io.github.fengin/image-gen-server.svg)](https://skillselion.com/mcp/tool/io.github.fengin/image-gen-server)
 
 基于即梦AI的图像生成服务，专门设计用于与Cursor IDE集成。它接收来自Cursor的文本描述，生成相应的图像，并提供图片下载和保存功能。
 
